@@ -1,0 +1,50 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "25.09.26",
+      "dependencies": {
+        "@boundaryml/baml": "0.207.0",
+      },
+      "devDependencies": {
+        "@types/bun": "latest",
+      },
+      "peerDependencies": {
+        "typescript": "^5",
+      },
+    },
+  },
+  "packages": {
+    "@boundaryml/baml": ["@boundaryml/baml@0.207.0", "", { "dependencies": { "@scarf/scarf": "^1.3.0" }, "optionalDependencies": { "@boundaryml/baml-darwin-arm64": "0.207.0", "@boundaryml/baml-darwin-x64": "0.207.0", "@boundaryml/baml-linux-arm64-gnu": "0.207.0", "@boundaryml/baml-linux-arm64-musl": "0.207.0", "@boundaryml/baml-linux-x64-gnu": "0.207.0", "@boundaryml/baml-linux-x64-musl": "0.207.0", "@boundaryml/baml-win32-x64-msvc": "0.207.0" }, "bin": { "baml": "cli.js", "baml-cli": "cli.js" } }, "sha512-wrmxK4N/+8zM7lQKP2t3CCT0Es3+RaWAvwaO4e4xEir12n9uUyY4yrcxLL+QscK9PK3aikmJXh2a3WFur2OzJw=="],
+
+    "@boundaryml/baml-darwin-arm64": ["@boundaryml/baml-darwin-arm64@0.207.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-aq+cIzyKhOq93Ms1v9ZymbFHXtnjFCmJXEIp9LrKYhx2XdUG/tLLcg8/QP6Opca+AUHkJ6lnGrx3gohbU1jXrA=="],
+
+    "@boundaryml/baml-darwin-x64": ["@boundaryml/baml-darwin-x64@0.207.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-GM+2hbaFSyH3KIOhPGmchQEc30CMPbeIGKXOjUzFfyPCSR0azFiFg219EIPb956/niHCpQgAhBp0rESJ3NUb+Q=="],
+
+    "@boundaryml/baml-linux-arm64-gnu": ["@boundaryml/baml-linux-arm64-gnu@0.207.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-EoyvsOi034ASPbkpGl4i/ld/AGVKkYUWvGEuZiF49qA1sk0zT2so9OK/VdMeLojjwdlgzKHavnI61kwj5NKrDw=="],
+
+    "@boundaryml/baml-linux-arm64-musl": ["@boundaryml/baml-linux-arm64-musl@0.207.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-uQrFntB/GjiFXsNmqES5LVbBvSOX+wX8/ZfG5pgmXu8i0JVqnfb1ADLZx+QfhtvHMFvrTzh/9klD1ZORpSaPLg=="],
+
+    "@boundaryml/baml-linux-x64-gnu": ["@boundaryml/baml-linux-x64-gnu@0.207.0", "", { "os": "linux", "cpu": "x64" }, "sha512-myq2fovwagxDn6Ul32gHWr7vFJJrI0SUagimuSM4Hfo4mvpLHh3KPyl435TeLnuh7hKstCTN+iL/CstJDUhskQ=="],
+
+    "@boundaryml/baml-linux-x64-musl": ["@boundaryml/baml-linux-x64-musl@0.207.0", "", { "os": "linux", "cpu": "x64" }, "sha512-l4WHDo+ap9tZyfqozlwpo+DA0v8hHrT0JzKBtcTyWjt6YDwZEoGiRp2x79qCjanT5Xh0EpUr+YuyxUtIfuu3tg=="],
+
+    "@boundaryml/baml-win32-x64-msvc": ["@boundaryml/baml-win32-x64-msvc@0.207.0", "", { "os": "win32", "cpu": "x64" }, "sha512-YbmdPJtvacV8qnvbmL3ZyZEeEJbKCViWAPm+LmOMemm47Gr6bgsY2o6TeN/Y8jtMF4MDati71iJsjl9QYew/fg=="],
+
+    "@scarf/scarf": ["@scarf/scarf@1.4.0", "", {}, "sha512-xxeapPiUXdZAE3che6f3xogoJPeZgig6omHEy1rIY5WVsB3H2BHNnZH+gHG6x91SCWyQCzWGsuL2Hh3ClO5/qQ=="],
+
+    "@types/bun": ["@types/bun@1.2.22", "", { "dependencies": { "bun-types": "1.2.22" } }, "sha512-5A/KrKos2ZcN0c6ljRSOa1fYIyCKhZfIVYeuyb4snnvomnpFqC0tTsEkdqNxbAgExV384OETQ//WAjl3XbYqQA=="],
+
+    "@types/node": ["@types/node@24.5.2", "", { "dependencies": { "undici-types": "~7.12.0" } }, "sha512-FYxk1I7wPv3K2XBaoyH2cTnocQEu8AOZ60hPbsyukMPLv5/5qr7V1i8PLHdl6Zf87I+xZXFvPCXYjiTFq+YSDQ=="],
+
+    "@types/react": ["@types/react@19.1.14", "", { "dependencies": { "csstype": "^3.0.2" } }, "sha512-ukd93VGzaNPMAUPy0gRDSC57UuQbnH9Kussp7HBjM06YFi9uZTFhOvMSO2OKqXm1rSgzOE+pVx1k1PYHGwlc8Q=="],
+
+    "bun-types": ["bun-types@1.2.22", "", { "dependencies": { "@types/node": "*" }, "peerDependencies": { "@types/react": "^19" } }, "sha512-hwaAu8tct/Zn6Zft4U9BsZcXkYomzpHJX28ofvx7k0Zz2HNz54n1n+tDgxoWFGB4PcFvJXJQloPhaV2eP3Q6EA=="],
+
+    "csstype": ["csstype@3.1.3", "", {}, "sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw=="],
+
+    "typescript": ["typescript@5.9.2", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-CWBzXQrc/qOkhidw1OzBTQuYRbfyxDXJMVJ1XNwUHGROVmuaeiEm3OslpZ1RV96d7SKKjZKrSJu3+t/xlw3R9A=="],
+
+    "undici-types": ["undici-types@7.12.0", "", {}, "sha512-goOacqME2GYyOZZfb5Lgtu+1IDmAlAEu5xnD3+xTzS10hT0vzpf0SPjkXwAw9Jm+4n/mQGDP3LO8CPbYROeBfQ=="],
+  }
+}
